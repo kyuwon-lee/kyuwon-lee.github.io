@@ -7,7 +7,7 @@ nav: true
 ---
 
 ## Peer-Reviewed Articles
-[5] "Who Gets Protection from Protectionism? Evidence from the Buy American Act." (with <a href='https://soohyuncho.github.io'>Soohyun Cho</a> and <a href='https://hyeyoungyou.com'>Hye Young You</a>). _Conditionally Accepted, American Political Science Review_  **<a href='https://kyuwon-lee.github.io/research/BAA_revised.pdf'><font size="2"> [pdf]</font></a>** 
+[5] "Who Gets Protection from Protectionism? Evidence from the Buy American Act." (with <a href='https://soohyuncho.github.io'>Soohyun Cho</a> and <a href='https://hyeyoungyou.com'>Hye Young You</a>). _Conditionally Accepted, American Political Science Review_  **<a href='https://kyuwon-lee.github.io/research/BAA_revised.pdf'><font size="2"> [pdf]</font></a>**  
 
 <details>
       <summary><b>abstract</b></summary>
