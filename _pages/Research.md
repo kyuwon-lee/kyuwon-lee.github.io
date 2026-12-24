@@ -63,7 +63,7 @@ nav: true
       
 ## Work in Progress
 
-Quitting in Protest, but to Where? Federal Employee Turnover and Policy Engagement Beyond Government (with Rebecca Perlman)
+Relocating Expertise: Downsizing of the Federal Bureaucracy and Policy Engagement Beyond Washington (with Rebecca Perlman)
 
 
 Following the Bureaucrats: Impacts of the Revolving Door in the EPA (with Rebecca Perlman)
